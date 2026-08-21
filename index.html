@@ -1,110 +1,107 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>設備管理システム</title>
 
-    style.css
+    <link rel
 
-    https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflarell.min.css
 </head>
 
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <h1>設備操作</h1>
+    <h1>設備操作</h1>
 
-        <div class="card">
-            <h2><i class="fa-solid fa-door-open"></i> ドア制御</h2>
+    <div class="card">
+        <h2><i class="fa-solid fa-door-open"></i> ドア制御</h2>
 
-            <div class="button-row">
-                <button class="btn green" onclick="doorOpen()">
-                    <i class="fa-solid fa-lock-open"></i>
-                    開門
-                </button>
+        <div class="button-row">
+            <button class="btn green" onclick="doorOpen()">
+                <i class="fa-solid fa-lock-open"></i>
+                開門
+            </button>
 
-                <button class="btn red" onclick="doorLock()">
-                    <i class="fa-solid fa-lock"></i>
-                    施錠
-                </button>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2><i class="fa-regular fa-lightbulb"></i> 照明制御</h2>
-
-            <div class="button-row">
-                <button class="btn orange" onclick="lightOn()">
-                    <i class="fa-solid fa-sun"></i>
-                    照明 ON
-                </button>
-
-                <button class="btn dark" onclick="lightOff()">
-                    <i class="fa-regular fa-lightbulb"></i>
-                    照明 OFF
-                </button>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2><i class="fa-regular fa-bell"></i> 警報制御</h2>
-
-            <button class="btn blue wide" onclick="alarmStop()">
-                <i class="fa-solid fa-bell-slash"></i>
-                警報停止
+            <button class="btn red" onclick="doorLock()">
+                <i class="fa-solid fa-lock"></i>
+                施錠
             </button>
         </div>
-
-        <div class="card">
-            <h2>デバイス状態</h2>
-
-            <div class="status-item">
-                <span>ドアコントローラ</span>
-                <span class="online">オンライン</span>
-            </div>
-
-            <div class="status-item">
-                <span>照明コントローラ</span>
-                <span class="online">オンライン</span>
-            </div>
-
-            <div class="status-item">
-                <span>警報装置</span>
-                <span class="offline">オフライン</span>
-            </div>
-
-            <div class="status-item">
-                <span>ネットワークカメラ</span>
-                <span class="online">オンライン</span>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2>システム情報</h2>
-
-            <div class="info-row">
-                <span>接続ユーザー</span>
-                <span>2名</span>
-            </div>
-
-            <div class="info-row">
-                <span>サーバー時刻</span>
-                <span id="clock"></span>
-            </div>
-
-            <div class="info-row">
-                <span>システム状態</span>
-                <span class="online">正常</span>
-            </div>
-        </div>
-
     </div>
 
-    script.js
+    <div class="card">
+        <h2><i class="fa-regular fa-lightbulb"></i> 照明制御</h2>
+
+        <div class="button-row">
+            <button class="btn orange" onclick="lightOn()">
+                照明 ON
+            </button>
+
+            <button class="btn dark" onclick="lightOff()">
+                照明 OFF
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2><i class="fa-solid fa-bell"></i> 警報制御</h2>
+
+        <button class="btn blue wide" onclick="alarmStop()">
+            警報停止
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>デバイス状態</h2>
+
+        <div class="status-item">
+            <span>ドアコントローラ</span>
+            <span class="online">オンライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>照明コントローラ</span>
+            <span class="online">オンライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>警報装置</span>
+            <span class="offline">オフライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>ネットワークカメラ</span>
+            <span class="online">オンライン</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>システム情報</h2>
+
+        <div class="info-row">
+            <span>接続ユーザー</span>
+            <span>2名</span>
+        </div>
+
+        <div class="info-row">
+            <span>サーバー時刻</span>
+            <span id="clock"></span>
+        </div>
+
+        <div class="info-row">
+            <span>システム状態</span>
+            <span class="online">正常</span>
+        </div>
+    </div>
+
+</div>
+
+script.js</script>
 
 </body>
-
 </html>
