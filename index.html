@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>設備管理システム</title>
+<link.css
+</head>
+<body>
+
+<div class="container">
+
+    <h1>設備操作</h1>
+
+    <!-- ドア制御 -->
+    <div class="card">
+        <h2>🚪 ドア制御</h2>
+
+        <div class="button-row">
+            <button class="btn green" onclick="doorOpen()">
+                🔓 開門
+            </button>
+
+            <button class="btn red" onclick="doorLock()">
+                🔒 施錠
+            </button>
+        </div>
+    </div>
+
+    <!-- 照明制御 -->
+    <div class="card">
+        <h2>💡 照明制御</h2>
+
+        <div class="button-row">
+            <button class="btn orange" onclick="lightOn()">
+                ☀ 照明 ON
+            </button>
+
+            <button class="btn dark" onclick="lightOff()">
+                ✨ 照明 OFF
+            </button>
+        </div>
+    </div>
+
+    <!-- 警報制御 -->
+    <div class="card">
+        <h2>🔔 警報制御</h2>
+
+        <button class="btn blue wide" onclick="alarmStop()">
+            🔕 警報停止
+        </button>
+    </div>
+
+    <!-- デバイス状態 -->
+    <div class="card">
+        <h2>デバイス状態</h2>
+
+        <div class="status-item">
+            <span>🚪 ドアコントローラ</span>
+            <span class="online">オンライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>💡 照明コントローラ</span>
+            <span class="online">オンライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>🔔 警報装置</span>
+            <span class="offline">オフライン</span>
+        </div>
+
+        <div class="status-item">
+            <span>📹 ネットワークカメラ</span>
+            <span class="online">オンライン</span>
+        </div>
+    </div>
+
+    <!-- システム情報 -->
+    <div class="card">
+        <h2>システム情報</h2>
+
+        <div class="info-row">
+            <span>接続ユーザー</span>
+            <span>2名</span>
+        </div>
+
+        <div class="info-row">
+            <span>サーバー時刻</span>
+            <span id="clock"></span>
+        </div>
+
+        <div class="info-row">
+            <span>システム状態</span>
+            <span class="online">正常</span>
+        </div>
+
+    </div>
+
+</div>
+
+script.js"></script>
+
+</body>
+</html>
